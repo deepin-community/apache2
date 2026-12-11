@@ -1,13 +1,12 @@
-apache2 (2.4.71-1~deb13u1deepin1) unstable; urgency=medium
+apache2 (2.4.72-1~deb13u1) trixie-security; urgency=medium
 
-  * Fix build failure on sw64 architecture by adding $(CRYPT_LIBS) to PROGRAM_LDADD
-    - Add $(CRYPT_LIBS) to PROGRAM_LDADD in Makefile.in for the main apache2 binary
-    - Add $(CRYPT_LIBS) to PROGRAM_LDADD in support/Makefile.in for the support tools
-    - On sw64, libcrypt.so.1.1 is not available, causing undefined reference to
-      crypt_r@XCRYPT_2.0 for tools that do not explicitly link with -lcrypt
-    - Restore the patch that was dropped during the 2.4.71 sync
+  * New upstream version 2.4.72 (Closes: CVE-2026-137827, CVE-2026-121991,
+    CVE-2026-130807, CVE-2026-138782, CVE-2026-141404, CVE-2026-106165,
+    CVE-2026-128881, CVE-2026-136280, CVE-2026-137884, CVE-2026-58577,
+    CVE-2026-130902, CVE-2026-135118, CVE-2026-138785, CVE-2026-140065)
+  * Unfuzz patches
 
- -- lichenggang <lichenggang@uniontech.com>  Wed, 18 Nov 2026 15:57:09 +0800
+ -- Xavier Guimard <yadd@debian.org>  Wed, 09 Dec 2026 21:12:12 +0100
 
 apache2 (2.4.71-1~deb13u1) trixie-security; urgency=medium
 

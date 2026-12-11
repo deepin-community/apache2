@@ -116,7 +116,7 @@ Last-Update: 2021-10-25
  
      if (errmsg) {
          return apr_psprintf(cmd->temp_pool,
-@@ -860,7 +896,8 @@
+@@ -861,7 +897,8 @@
                           cmd->config_file->line_number,
                           cmd->config_file->name);
  
@@ -126,7 +126,7 @@ Last-Update: 2021-10-25
  
      errmsg = process_content(cmd->temp_pool, macro, replacements,
                               NULL, &contents);
-@@ -911,6 +948,18 @@
+@@ -912,6 +949,18 @@
      return NULL;
  }
  
@@ -145,7 +145,7 @@ Last-Update: 2021-10-25
  /************************************************************* EXPORT MODULE */
  
  /*
-@@ -924,7 +973,11 @@
+@@ -925,7 +974,11 @@
      AP_INIT_RAW_ARGS(USE_MACRO, use_macro, NULL, EXEC_ON_READ | OR_ALL,
                       "Use of a macro."),
      AP_INIT_TAKE1(UNDEF_MACRO, undef_macro, NULL, EXEC_ON_READ | OR_ALL,
